@@ -1,0 +1,25 @@
+# Dataset
+data/raw/
+*.jsonl
+
+# FAISS
+models/
+*.index
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+
+# Logs
+logs/
+*.log
